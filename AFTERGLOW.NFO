@@ -1,0 +1,44 @@
++----------------------------------------------------------------------+
+|                                                                      |
+|                _    __ ____  ____  ______ ______ _  __               |
+|               | |  / // __ \/ __ \/_  __// ____/| |/ /               |
+|               | | / // / / / /_/ / / /  / __/   |   /                |
+|               | |/ // /_/ / _, _/ / /  / /___  /   |                 |
+|               |___/ \____/_/ |_| /_/  /_____/ /_/|_|                 |
+|                                                                      |
+|                      *   A F T E R G L O W   *                       |
+|                                                                      |
+|        64K INTRO     /     LINUX x86-64     /     DISK 1 OF 1        |
+|                                                                      |
++----------------------------------------------------------------------+
+|                                                                      |
+|    FROM THE VALLEY TO THE RINGS                                      |
+|                                                                      |
+|    The sun is going down. A chrome title hangs over the wireframe    |
+|    hills. Ride the glider through the gates, past the last light     |
+|    on the water and out to the planet with the floppy in orbit.      |
+|                                                                      |
+|    Every pixel comes from the CPU. The tune starts as a handful      |
+|    of Fourier coefficients and forty-eight bars of tracker rows.     |
+|    Give it a second lap and watch the last title meet the first.     |
+|                                                                      |
++----------------------------------------------------------------------+
+|                                                                      |
+|    BOOT          ./afterglow --fullscreen                            |
+|    DECK          SDL2   *   640 x 360   *   48 kHz stereo            |
+|    NEEDLE        128 BPM   *   F# minor   *   90 seconds             |
+|                                                                      |
+|    1 - 6         Jump straight to a part                             |
+|    LEFT / RIGHT  Previous or next part                               |
+|    SPACE         Hold the picture and sound                          |
+|    M             Cut or restore the sound                            |
+|    C             Switch glow and scanlines on or off                 |
+|    F             Window or fullscreen                                |
+|    ESC           Back to the shell                                   |
+|                                                                      |
++----------------------------------------------------------------------+
+|                                                                      |
+|       GREETINGS TO RAZOR 1911, TRSI, FAIRLIGHT AND THE SILENTS       |
+|                 AND TO EVERYONE STILL COUNTING BYTES                 |
+|                                                                      |
++----------------------------------------------------------------------+
